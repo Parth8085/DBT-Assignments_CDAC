@@ -1,0 +1,454 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9 Microsoft Windows [Version 10.0.19045.6456]\par
+(c) Microsoft Corporation. All rights reserved.\par
+\par
+C:\\Users\\IET>mysql --host=192.168.10.117 --port=3306 --user=dac47 --password=welcome\par
+mysql: [Warning] Using a password on the command line interface can be insecure.\par
+Welcome to the MySQL monitor.  Commands end with ; or \\g.\par
+Your MySQL connection id is 428\par
+Server version: 8.0.44 MySQL Community Server - GPL\par
+\par
+Copyright (c) 2000, 2025, Oracle and/or its affiliates.\par
+\par
+Oracle is a registered trademark of Oracle Corporation and/or its\par
+affiliates. Other names may be trademarks of their respective\par
+owners.\par
+\par
+Type 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\par
+\par
+mysql> use dac47;\par
+Database changed\par
+mysql> select * from emp;\par
++-------+----------+--------+---------------------+------+------------+------+------+--------+---------+--------------+------------+------------+----------+\par
+| EMPNO | ENAME    | GENDER | JOB                 | MGR  | HIREDATE   | SAL  | COMM | DEPTNO | BONUSID | USER NAME    | PWD        | PHONE      | isActive |\par
++-------+----------+--------+---------------------+------+------------+------+------+--------+---------+--------------+------------+------------+----------+\par
+|  6001 | GITA     | F      | Compliance officers | 7920 | 1981-07-19 | 1750 | NULL |     30 |       1 | GITA         | sales@2017 | NULL       |        1 |\par
+|  6129 | VRUSHALI | F      | Compliance officers | 7920 | 1981-07-19 | 1750 | NULL |     50 |       1 | VRUSHALI     | PUN@8877   | NULL       |        1 |\par
+|  6473 | SHARMIN  | F      | Public Relation     | 7920 | 1981-07-19 | 1750 | NULL |     20 |       1 | SHARMIN      | a12recmpm  | NULL       |        1 |\par
+|  6781 | BANDISH  | F      | Public Relation     | 7920 | 1981-07-19 | 1750 | NULL |     20 |       1 | BANDISH      | a12recmpm  | NULL       |        1 |\par
+|  7369 | SMITH    | M      | CLERK               | 7902 | 1980-12-17 |  800 | NULL |     20 |       2 | TRITONE      | a12recmpm  | 7032300023 |        0 |\par
+|  7415 | AARAV    | M      | CLERK               | 7902 | 1981-12-31 | 3350 | NULL |     10 |    NULL | AARAV        | NULL       | 7032300084 |        0 |\par
+|  7421 | THOMAS   | M      | CLERK               | 7920 | 1981-07-19 | 1750 | NULL |     10 |       1 | THOMAS       | r50mpm     | 7032300011 |        0 |\par
+|  7499 | ALLEN    | M      | SALESMAN            | 7698 | 1981-02-20 | 1600 |  300 |     30 |       4 | ALWAYS TESTE | sales@2017 | 7032300096 |        1 |\par
+|  7521 | WARD     | M      | SALESMAN            | 7698 | 1981-02-22 | 1250 |  500 |     30 |       1 | WARD         | sales@2017 | 7132300034 |        1 |\par
+|  7566 | JONES    | M      | MANAGER             | 7839 | 1981-04-02 | 2975 | NULL |     20 |       4 | HONEYCOMB    | a12recmpm  | 7132300039 |        1 |\par
+|  7654 | MARTIN   | M      | SALESMAN            | 7698 | 1981-09-28 | 1250 | 1400 |     30 |       6 | LIFE RACER   | sales@2017 | 7132300050 |        1 |\par
+|  7698 | BLAKE    | M      | MANAGER             | 7839 | 1981-05-01 | 2850 | NULL |     30 |       1 | BIG BEN      | sales@2017 | 7132300027 |        1 |\par
+|  7782 | CLARK    | M      | MANAGER             | 7839 | 1981-06-09 | 2450 | NULL |     10 |       3 | CLARK        | r50mpm     | 7032300001 |        1 |\par
+|  7788 | SCOTT    | M      | ANALYST             | 7566 | 1982-12-09 | 3000 | NULL |     20 |       3 | WHITE SAND   | a12recmpm  | NULL       |        1 |\par
+|  7839 | KING     | M      | PRESIDENT           | NULL | 1981-11-17 | 5000 | NULL |     10 |       1 | KING         | r50mpm     | 7132300081 |        1 |\par
+|  7840 | FRED     | M      | vice PRESIDENT      | 7839 | 1983-08-09 | 5000 | NULL |     20 |       1 | SAND STONE   | a12recmpm  | NULL       |        1 |\par
+|  7844 | TURNER   | M      | SALESMAN            | 7698 | 1981-09-08 | 1500 |    0 |     30 |       5 | SAND DUST    | sales@2017 | NULL       |        1 |\par
+|  7876 | ADAMS    | M      | CLERK               | 7788 | 1983-01-12 | 1100 | NULL |     20 |       1 | CRAZY ANYONE | a12recmpm  | 7132300086 |        1 |\par
+|  7888 | Ruhan    | M      | Network             | 7888 | 1983-08-09 | 2000 | NULL |     60 |       1 | Ruhan        | BRD@1122   | NULL       |        1 |\par
+|  7889 | Neel     | M      | vice PRESIDENT      | 7839 | 1983-08-09 | 1000 | NULL |     60 |       0 | Neel         | BRD@1122   | NULL       |        1 |\par
+|  7900 | JAMES    | M      | CLERK               | 7698 | 1981-12-03 |  950 | NULL |     30 |       2 | CRAZY LEADER | sales@2017 | 7132300042 |        1 |\par
+|  7902 | FORD     | M      | ANALYST             | 7566 | 1981-12-03 | 3000 | NULL |     20 |       4 | CONBRIO      | a12recmpm  | NULL       |        0 |\par
+|  7919 | HOFFMAN  | M      | MANAGER             | 7566 | 1982-03-24 | 4150 | NULL |     30 |       3 | INTERVAL     | sales@2017 | NULL       |        1 |\par
+|  7920 | GRASS    | M      | SALESMAN            | 7919 | 1980-02-14 | 2575 | 2700 |     30 |       5 | GRASS        | sales@2017 | NULL       |        1 |\par
+|  7934 | MILLER   | M      | CLERK               | 7782 | 1982-01-23 | 1300 | 1300 |     10 |       2 | QUARTERNOTE  | r50mpm     | 7132300055 |        0 |\par
+|  7945 | AARUSH   | M      | SALESMAN            | 7902 | 1980-02-14 | 1350 | 2700 |     30 |    NULL | AARUSH       | ABCDEF     | NULL       |        0 |\par
+|  7949 | ALEX     | M      | MANAGER             | 7698 | 1982-01-24 | 1250 |  500 |     30 |       5 | QUARTERREST  | sales@2017 | 7156567183 |        1 |\par
+|  8433 | NATASHA  | F      | CLERK               | 7920 | 1981-07-19 | 1750 | NULL |     30 |       1 | NATASHA      | sales@2017 | NULL       |        1 |\par
+|  9400 | SANGITA  | F      | Compliance officers | 7920 | 1981-07-19 | 1750 | NULL |     50 |       1 | SANGITA      | NULL       | NULL       |        1 |\par
+|  9473 | SUPRIYA  | F      | ANALYST             | 7920 | 1981-07-19 | 1750 | NULL |     50 |       1 | SUPRIYA      | XYZ@1234   | NULL       |        1 |\par
++-------+----------+--------+---------------------+------+------------+------+------+--------+---------+--------------+------------+------------+----------+\par
+30 rows in set (0.00 sec)\par
+\par
+mysql> select ENAME from emp;\par
++----------+\par
+| ENAME    |\par
++----------+\par
+| GITA     |\par
+| VRUSHALI |\par
+| SHARMIN  |\par
+| BANDISH  |\par
+| SMITH    |\par
+| AARAV    |\par
+| THOMAS   |\par
+| ALLEN    |\par
+| WARD     |\par
+| JONES    |\par
+| MARTIN   |\par
+| BLAKE    |\par
+| CLARK    |\par
+| SCOTT    |\par
+| KING     |\par
+| FRED     |\par
+| TURNER   |\par
+| ADAMS    |\par
+| Ruhan    |\par
+| Neel     |\par
+| JAMES    |\par
+| FORD     |\par
+| HOFFMAN  |\par
+| GRASS    |\par
+| MILLER   |\par
+| AARUSH   |\par
+| ALEX     |\par
+| NATASHA  |\par
+| SANGITA  |\par
+| SUPRIYA  |\par
++----------+\par
+30 rows in set (0.00 sec)\par
+\par
+mysql> select Ename,Job from emp;\par
++----------+---------------------+\par
+| Ename    | Job                 |\par
++----------+---------------------+\par
+| GITA     | Compliance officers |\par
+| VRUSHALI | Compliance officers |\par
+| SHARMIN  | Public Relation     |\par
+| BANDISH  | Public Relation     |\par
+| SMITH    | CLERK               |\par
+| AARAV    | CLERK               |\par
+| THOMAS   | CLERK               |\par
+| ALLEN    | SALESMAN            |\par
+| WARD     | SALESMAN            |\par
+| JONES    | MANAGER             |\par
+| MARTIN   | SALESMAN            |\par
+| BLAKE    | MANAGER             |\par
+| CLARK    | MANAGER             |\par
+| SCOTT    | ANALYST             |\par
+| KING     | PRESIDENT           |\par
+| FRED     | vice PRESIDENT      |\par
+| TURNER   | SALESMAN            |\par
+| ADAMS    | CLERK               |\par
+| Ruhan    | Network             |\par
+| Neel     | vice PRESIDENT      |\par
+| JAMES    | CLERK               |\par
+| FORD     | ANALYST             |\par
+| HOFFMAN  | MANAGER             |\par
+| GRASS    | SALESMAN            |\par
+| MILLER   | CLERK               |\par
+| AARUSH   | SALESMAN            |\par
+| ALEX     | MANAGER             |\par
+| NATASHA  | CLERK               |\par
+| SANGITA  | Compliance officers |\par
+| SUPRIYA  | ANALYST             |\par
++----------+---------------------+\par
+30 rows in set (0.00 sec)\par
+\par
+mysql> show tables;\par
++---------------------+\par
+| Tables_in_dac47     |\par
++---------------------+\par
+| a                   |\par
+| activity            |\par
+| agent               |\par
+| airline_seats       |\par
+| andor               |\par
+| atm                 |\par
+| b                   |\par
+| bankloan            |\par
+| batch_schedule      |\par
+| betweensalary       |\par
+| bitwise             |\par
+| blanktablea         |\par
+| blanktableb         |\par
+| blog                |\par
+| bonus               |\par
+| books               |\par
+| brands              |\par
+| bus_stops           |\par
+| cafe                |\par
+| candidate           |\par
+| cardpayments        |\par
+| cashpayments        |\par
+| categories          |\par
+| category            |\par
+| city                |\par
+| classandsubjects    |\par
+| client              |\par
+| cnumbers            |\par
+| coalesce            |\par
+| comments            |\par
+| company             |\par
+| countnulls          |\par
+| countnumbers        |\par
+| cricketwinnerteam   |\par
+| customer            |\par
+| customers           |\par
+| demodept1           |\par
+| demodept2           |\par
+| dept                |\par
+| dept1               |\par
+| dhl                 |\par
+| docs                |\par
+| doctor              |\par
+| doctorvisits        |\par
+| dummy               |\par
+| duplicate           |\par
+| emp                 |\par
+| emp1                |\par
+| emp2                |\par
+| emp_attendance      |\par
+| emp_cards           |\par
+| emp_phone           |\par
+| empj                |\par
+| emppp               |\par
+| envelope            |\par
+| facebook            |\par
+| fedex               |\par
+| food                |\par
+| food_category_tags  |\par
+| food_items          |\par
+| fromstoreorders     |\par
+| fruits              |\par
+| fullname            |\par
+| hall_ticket         |\par
+| hobby               |\par
+| ipl                 |\par
+| item                |\par
+| job_list            |\par
+| key_parts           |\par
+| labtestlist         |\par
+| leading_zeroes      |\par
+| leadtable           |\par
+| licence             |\par
+| linkedin            |\par
+| location            |\par
+| managers            |\par
+| mass_table          |\par
+| medicinelist        |\par
+| menucard            |\par
+| missingnumbers      |\par
+| nearest             |\par
+| new                 |\par
+| newbooks            |\par
+| null1               |\par
+| null2               |\par
+| nullif              |\par
+| numberstring        |\par
+| onlineorders        |\par
+| ord                 |\par
+| order1              |\par
+| order_items         |\par
+| orderdetails        |\par
+| orders              |\par
+| overlapping_dates   |\par
+| overtime            |\par
+| patient             |\par
+| phonecall           |\par
+| pivot_table         |\par
+| plumber             |\par
+| plumber_service_map |\par
+| points              |\par
+| population          |\par
+| price               |\par
+| product             |\par
+| product_sales       |\par
+| products            |\par
+| pune_metro_stations |\par
+| quarterly_revenue   |\par
+| r                   |\par
+| r1                  |\par
+| r2                  |\par
+| races               |\par
+| regexpr             |\par
+| repeatingnumbers    |\par
+| replacedept         |\par
+| reservations        |\par
+| revenue             |\par
+| rockets             |\par
+| room_assigned       |\par
+| room_staff          |\par
+| rooms               |\par
+| runners             |\par
+| runningserver       |\par
+| sales               |\par
+| sales1              |\par
+| sales_channel       |\par
+| salespeople         |\par
+| salesperson         |\par
+| salgrade            |\par
+| server              |\par
+| service             |\par
+| seta                |\par
+| setb                |\par
+| shop                |\par
+| softdrink           |\par
+| sort                |\par
+| sourcecity          |\par
+| sourcenames         |\par
+| stadium             |\par
+| stages              |\par
+| states              |\par
+| station             |\par
+| status              |\par
+| stocks              |\par
+| stringnumber        |\par
+| student             |\par
+| swapcity            |\par
+| tablea              |\par
+| tableaa             |\par
+| tableb              |\par
+| tablebb             |\par
+| targetcity          |\par
+| targetnames         |\par
+| tasks               |\par
+| teams               |\par
+| temp1               |\par
+| trainers            |\par
+| trains              |\par
+| traintimetable      |\par
+| transactions        |\par
+| unpivot_table       |\par
+| ups                 |\par
+| vote_response       |\par
+| votes               |\par
+| warehouse           |\par
+| x                   |\par
+| year_of_service     |\par
+| yearly_revenue      |\par
+| years               |\par
+| z                   |\par
++---------------------+\par
+170 rows in set (0.01 sec)\par
+\par
+mysql> select * from demodept1;\par
++--------+------------+----------+------------+------------+\par
+| DEPTNO | DNAME      | LOC      | PWD        | STARTEDON  |\par
++--------+------------+----------+------------+------------+\par
+|     10 | ACCOUNTING | NEW YORK | r50mpm     | 24/03/1989 |\par
+|     20 | RESEARCH   | DALLAS   | a12recmpm  | 12/04/1989 |\par
+|     30 | SALES      | CHICAGO  | sales@2017 | 13/04/1989 |\par
+|     40 | OPERATIONS | BOSTON   | opr@123    | 12/07/1989 |\par
+|     50 | HR         | PUNE     | PUN@8877   | 22/12/1989 |\par
+|     60 | IT         | BARODA   | BRD@1122   | 02/10/1989 |\par
+|     50 | A          | A        | NULL       | NULL       |\par
+|     60 | B          | B        | NULL       | NULL       |\par
+|     70 | C          | C        | NULL       | NULL       |\par
+|     80 | D          | D        | NULL       | NULL       |\par
+|     90 | E          | E        | NULL       | NULL       |\par
+|    100 | F          | F        | NULL       | NULL       |\par
++--------+------------+----------+------------+------------+\par
+12 rows in set (0.04 sec)\par
+\par
+mysql> select DNAME from demodept1;\par
++------------+\par
+| DNAME      |\par
++------------+\par
+| ACCOUNTING |\par
+| RESEARCH   |\par
+| SALES      |\par
+| OPERATIONS |\par
+| HR         |\par
+| IT         |\par
+| A          |\par
+| B          |\par
+| C          |\par
+| D          |\par
+| E          |\par
+| F          |\par
++------------+\par
+12 rows in set (0.00 sec)\par
+\par
+mysql> select Empno,Ename as Employee_Name ,Sal from emp;\par
++-------+---------------+------+\par
+| Empno | Employee_Name | Sal  |\par
++-------+---------------+------+\par
+|  6001 | GITA          | 1750 |\par
+|  6129 | VRUSHALI      | 1750 |\par
+|  6473 | SHARMIN       | 1750 |\par
+|  6781 | BANDISH       | 1750 |\par
+|  7369 | SMITH         |  800 |\par
+|  7415 | AARAV         | 3350 |\par
+|  7421 | THOMAS        | 1750 |\par
+|  7499 | ALLEN         | 1600 |\par
+|  7521 | WARD          | 1250 |\par
+|  7566 | JONES         | 2975 |\par
+|  7654 | MARTIN        | 1250 |\par
+|  7698 | BLAKE         | 2850 |\par
+|  7782 | CLARK         | 2450 |\par
+|  7788 | SCOTT         | 3000 |\par
+|  7839 | KING          | 5000 |\par
+|  7840 | FRED          | 5000 |\par
+|  7844 | TURNER        | 1500 |\par
+|  7876 | ADAMS         | 1100 |\par
+|  7888 | Ruhan         | 2000 |\par
+|  7889 | Neel          | 1000 |\par
+|  7900 | JAMES         |  950 |\par
+|  7902 | FORD          | 3000 |\par
+|  7919 | HOFFMAN       | 4150 |\par
+|  7920 | GRASS         | 2575 |\par
+|  7934 | MILLER        | 1300 |\par
+|  7945 | AARUSH        | 1350 |\par
+|  7949 | ALEX          | 1250 |\par
+|  8433 | NATASHA       | 1750 |\par
+|  9400 | SANGITA       | 1750 |\par
+|  9473 | SUPRIYA       | 1750 |\par
++-------+---------------+------+\par
+30 rows in set (0.00 sec)\par
+\par
+mysql> select Job as Designation,Comm as Allowances,Ename as Name from emp;\par
++---------------------+------------+----------+\par
+| Designation         | Allowances | Name     |\par
++---------------------+------------+----------+\par
+| Compliance officers |       NULL | GITA     |\par
+| Compliance officers |       NULL | VRUSHALI |\par
+| Public Relation     |       NULL | SHARMIN  |\par
+| Public Relation     |       NULL | BANDISH  |\par
+| CLERK               |       NULL | SMITH    |\par
+| CLERK               |       NULL | AARAV    |\par
+| CLERK               |       NULL | THOMAS   |\par
+| SALESMAN            |        300 | ALLEN    |\par
+| SALESMAN            |        500 | WARD     |\par
+| MANAGER             |       NULL | JONES    |\par
+| SALESMAN            |       1400 | MARTIN   |\par
+| MANAGER             |       NULL | BLAKE    |\par
+| MANAGER             |       NULL | CLARK    |\par
+| ANALYST             |       NULL | SCOTT    |\par
+| PRESIDENT           |       NULL | KING     |\par
+| vice PRESIDENT      |       NULL | FRED     |\par
+| SALESMAN            |          0 | TURNER   |\par
+| CLERK               |       NULL | ADAMS    |\par
+| Network             |       NULL | Ruhan    |\par
+| vice PRESIDENT      |       NULL | Neel     |\par
+| CLERK               |       NULL | JAMES    |\par
+| ANALYST             |       NULL | FORD     |\par
+| MANAGER             |       NULL | HOFFMAN  |\par
+| SALESMAN            |       2700 | GRASS    |\par
+| CLERK               |       1300 | MILLER   |\par
+| SALESMAN            |       2700 | AARUSH   |\par
+| MANAGER             |        500 | ALEX     |\par
+| CLERK               |       NULL | NATASHA  |\par
+| Compliance officers |       NULL | SANGITA  |\par
+| ANALYST             |       NULL | SUPRIYA  |\par
++---------------------+------------+----------+\par
+30 rows in set (0.00 sec)\par
+\par
+mysql> select loc as Location, dname as `Department Names` from demodept1;\par
++----------+------------------+\par
+| Location | Department Names |\par
++----------+------------------+\par
+| NEW YORK | ACCOUNTING       |\par
+| DALLAS   | RESEARCH         |\par
+| CHICAGO  | SALES            |\par
+| BOSTON   | OPERATIONS       |\par
+| PUNE     | HR               |\par
+| BARODA   | IT               |\par
+| A        | A                |\par
+| B        | B                |\par
+| C        | C                |\par
+| D        | D                |\par
+| E        | E                |\par
+| F        | F                |\par
++----------+------------------+\par
+12 rows in set (0.00 sec)\par
+\par
+mysql> select * from managers;\par
++--------+----------+\par
+| emp_id | name     |\par
++--------+----------+\par
+|      1 | saleel   |\par
+|      2 | sharmin  |\par
+|      3 | vrushali |\par
+|   NULL | neel     |\par
++--------+----------+\par
+4 rows in set (0.03 sec)\par
+\par
+mysql>\par
+}
+ 
